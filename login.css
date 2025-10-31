@@ -1,0 +1,348 @@
+/* --- 1. Global & Utility Styles --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.5;
+    background-color: #f7f9fc; /* Default background for most pages (forms/dashboard) */
+}
+
+/* Base Link Styles */
+a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+/* Logo */
+.logo {
+    font-weight: bold;
+    color: #1a1a1a;
+}
+
+/* --- 2. Button Styles (Reused across pages) --- */
+
+.btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s;
+    text-align: center;
+    display: inline-block;
+}
+
+.btn-primary, .submit-btn, .btn-create-event {
+    background-color: #007bff; /* Main blue color */
+    color: white;
+}
+
+.btn-primary:hover, .submit-btn:hover, .btn-create-event:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #333;
+    padding: 10px 15px;
+    font-weight: 500;
+}
+
+.btn-secondary:hover {
+    color: #007bff;
+}
+
+/* --- 3. Header Styles (Two Variations) --- */
+
+/* Full Header (Landing Page, Dashboard) */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.header .logo {
+    font-size: 1.25rem;
+    color: #007bff;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login-link {
+    color: #333;
+    font-size: 0.95rem;
+    padding: 6px 10px;
+}
+
+.signup-button {
+    background-color: #007bff;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* Simple Header (Simple Login/Sign Up Page) */
+.simple-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.simple-header .logo {
+    font-size: 1rem;
+    color: #1a1a1a;
+    margin-right: 20px;
+}
+
+.simple-nav {
+    display: flex;
+    gap: 10px;
+}
+
+.header-link {
+    color: #007bff;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+
+/* --- 4. Form & Card Styles (Sign Up, Login) --- */
+
+.auth-container {
+    display: flex;
+    justify-content: center;
+    /* align-items: flex-start for Sign Up, align-items: center for Login */
+    align-items: center; 
+    padding: 40px 20px;
+    min-height: calc(100vh - 80px);
+}
+
+.auth-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 450px; 
+}
+
+.login-card {
+    max-width: 400px; /* Slightly narrower for login */
+}
+
+.card-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0 0 5px 0;
+}
+
+.card-header p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    color: #444;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+.card-footer-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+/* Account Type Selector (Sign Up Specific) */
+.type-buttons {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.type-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background-color: white;
+    color: #333;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.type-btn:first-child { border-right: 1px solid #ddd; }
+.type-btn.active { background-color: #007bff; color: white; }
+
+/* --- 5. Landing Page Specific Styles --- */
+
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+    padding: 40px 20px;
+    background-color: #ffffff; /* Override background to white */
+}
+
+.content-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.text-content {
+    flex: 1;
+    max-width: 500px;
+    padding-right: 50px;
+}
+
+.text-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.visual-placeholder {
+    width: 350px;
+    height: 400px;
+    background: linear-gradient(135deg, #f0f3ff, #ffe7f0);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* --- 6. Dashboard Specific Styles --- */
+
+.dashboard-header {
+    /* Same as .header but without the white background override */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.dash-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-link {
+    color: #666;
+    font-size: 0.95rem;
+    padding: 5px 0;
+    position: relative;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #007bff;
+}
+
+.dashboard-main {
+    padding: 30px 40px;
+}
+
+.welcome-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.welcome-text h1 {
+    font-size: 1.75rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.stat-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.event-item {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.event-meta {
+    display: flex;
+    gap: 20px;
+    font-size: 0.85rem;
+}

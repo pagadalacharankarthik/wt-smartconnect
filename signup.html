@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartConnect - Create Account</title>
+    <link rel="stylesheet" href="signup.css"> </head>
+<body>
+
+    <header class="header">
+        <div class="logo">SmartConnect</div>
+        <nav class="nav">
+            <a href="#" class="login-link">Login</a>
+            <a href="#" class="signup-button">Sign Up</a>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            
+            <div class="card-header">
+                <h2>Create Account</h2>
+                <p>Join SmartConnect today</p>
+            </div>
+            
+            <form class="create-account-form">
+                
+                <div class="form-group type-selector">
+                    <label>I am a</label>
+                    <div class="type-buttons" id="user-type-selector">
+                        <button type="button" class="type-btn" data-type="public">Public User</button>
+                        <button type="button" class="type-btn active" data-type="org">Organization</button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="name-field">Name *</label>
+                    <input type="text" id="name-field" placeholder="Organization name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+
+                <div id="org-fields-container"> 
+                    <div class="form-group">
+                        <label for="org-type">Organization Type</label>
+                        <input type="text" id="org-type" placeholder="e.g., Tech, Cultural, Sports">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-person">Contact Person</label>
+                        <input type="text" id="contact-person" placeholder="Contact person name">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password *</label>
+                    <input type="password" id="confirm-password" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-btn">Create Account</button>
+                
+                <p class="card-footer-link">
+                    Already have an account? <a href="#">Sign in</a>
+                </p>
+
+            </form>
+        </div>
+    </main>
+
+    <script src="signup.js"></script> </body>
+</html>

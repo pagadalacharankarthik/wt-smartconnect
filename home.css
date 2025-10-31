@@ -1,0 +1,212 @@
+/* Basic Reset and Global Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* White background */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Header Styling --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #eee; /* Optional light border */
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #007bff; /* Logo color (matches the primary button) */
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.95rem;
+    padding: 8px 15px; /* Added padding to align with Sign Up button height */
+}
+
+.signup-button {
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.signup-button:hover {
+    background-color: #0056b3;
+}
+
+
+/* --- Hero Section Styling --- */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px); /* Full viewport height minus header height */
+    padding: 40px 20px;
+}
+
+.content-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+/* Left Content (Text) */
+.text-content {
+    flex: 1;
+    max-width: 500px;
+    padding-right: 50px;
+}
+
+.text-content h1 {
+    font-size: 3rem; /* Large, bold headline */
+    font-weight: 800;
+    color: #1a1a1a;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.text-content p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Button Base Styles */
+.btn {
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    white-space: nowrap;
+}
+
+/* Primary Button (Blue) */
+.btn-primary {
+    background-color: #007bff; /* Main blue color */
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Secondary Button (Sign In - White/Light) */
+.btn-secondary {
+    background-color: transparent;
+    color: #333;
+    border: none; /* Looks like plain text with padding */
+    padding: 12px 0; /* Remove horizontal padding for a lighter look */
+}
+
+.btn-secondary:hover {
+    color: #007bff;
+}
+
+/* Right Content (Visual) */
+.visual-content {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end; /* Align box to the right */
+}
+
+.visual-placeholder {
+    width: 350px;
+    height: 400px;
+    background: linear-gradient(135deg, #f0f3ff, #ffe7f0); /* Soft gradient background */
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.visual-placeholder svg {
+    margin-bottom: 10px;
+}
+
+.visual-placeholder p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #555;
+    font-weight: 500;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 900px) {
+    .content-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-content {
+        padding-right: 0;
+        margin-bottom: 50px;
+        max-width: 100%;
+    }
+
+    .text-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .cta-buttons {
+        justify-content: center;
+    }
+
+    .visual-content {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 15px 20px;
+    }
+
+    .content-container {
+        padding: 0 20px;
+    }
+
+    .text-content h1 {
+        font-size: 2rem;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
